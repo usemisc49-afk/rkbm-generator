@@ -1,0 +1,24 @@
+{
+  "name": "Generator RKBM - PT. Gawi Bamara Tharus",
+  "short_name": "RKBM GBT",
+  "description": "Aplikasi Mobile-First Offline Generator RKBM & Persetujuan B/M PT. (PBM) Gawi Bamara Tharus",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#1b365d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
